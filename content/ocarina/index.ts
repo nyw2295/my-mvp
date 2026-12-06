@@ -1,12 +1,14 @@
 import type { ChapterContent, ChapterMeta } from "./types";
 import beginning from "./01-beginning.json";
+import dekuTree from "./02-deku-tree.json";
+import hyruleCastle from "./03-hyrule-castle.json";
 
 // 장 목록 (Wikibooks 본편 순서). 한국어 이름은 가칭이에요.
 // content가 있는 장만 공략을 볼 수 있고, 나머지는 "준비 중"으로 보여요.
 export const chapters: ChapterMeta[] = [
   { number: 1, title: "시작 · 코키리 숲", original: "The Beginning", content: beginning as ChapterContent },
-  { number: 2, title: "데쿠 나무 속", original: "Inside the Deku Tree" },
-  { number: 3, title: "하이랄 성", original: "Hyrule Castle" },
+  { number: 2, title: "데쿠 나무 속", original: "Inside the Deku Tree", content: dekuTree as ChapterContent },
+  { number: 3, title: "하이랄 성", original: "Hyrule Castle", content: hyruleCastle as ChapterContent },
   { number: 4, title: "카카리코 마을", original: "Kakariko Village" },
   { number: 5, title: "고론 시티", original: "Goron City" },
   { number: 6, title: "미혹의 숲", original: "The Lost Woods" },
